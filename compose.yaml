@@ -1,0 +1,23 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      # Mount config.json to allow runtime configuration changes
+      - ./config.json:/app/config.json:ro
+      # Optional: Mount a custom config directory
+      # - ./configs:/app/configs:ro
+      # - CONFIG_PATH=/app/configs/custom-config.json
+    restart: unless-stopped
+    # Optional: Add health check
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

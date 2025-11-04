@@ -1,0 +1,61 @@
+{
+  "repositories": [
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "url": "https://github.com/vercel/next.js",
+      "tagGroups": [
+        {
+          "name": "Stable Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+$"
+        },
+        {
+          "name": "Beta Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+-beta\\.\\d+$"
+        },
+        {
+          "name": "RC Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+-rc\\.\\d+$"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "url": "https://github.com/facebook/react",
+      "tagGroups": [
+        {
+          "name": "Stable Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+$"
+        },
+        {
+          "name": "18.x",
+          "pattern": "^v18.+$"
+        },
+        {
+          "name": "Experimental",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+-experimental-"
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "url": "https://github.com/microsoft/TypeScript",
+      "tagGroups": [
+        {
+          "name": "Stable Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+$"
+        },
+        {
+          "name": "Beta Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+-beta$"
+        },
+        {
+          "name": "RC Releases",
+          "pattern": "^v\\d+\\.\\d+\\.\\d+-rc$"
+        }
+      ]
+    }
+  ]
+}
